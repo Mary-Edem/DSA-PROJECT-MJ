@@ -12,5 +12,9 @@ The primary data source here is data sale.csv and this is an open source data th
 
 TOOL USED
   - Ms Excel for Data Cleaning [Download here](https://www.microsoft.com)
+  - SGL Server (For Quarying and Analysis)
+  - Power BI (For creating a report)
+  - Ms Power point ( For presentation)
+    
 
 This is my first portfolio, while learning at the Incubator Hub.
