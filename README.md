@@ -22,6 +22,12 @@ The primary data source here is data sale.csv and this is an open source data th
    1. Data loading and Inspection
    2. Handling missing variables
    3. Data cleaning and formating
+
+Eg
+```
+select A,B,C
+WHERE A > B
+```
     
 
 This is my first portfolio, while learning at the Incubator Hub.
