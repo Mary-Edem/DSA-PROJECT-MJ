@@ -10,4 +10,7 @@ DATA SOURCE
 
 The primary data source here is data sale.csv and this is an open source data that can be freely download from an open source online such as Kaggle or FRED or any other data repository site.
 
+TOOL USED
+  - Ms Excel for Data Cleaning [Download here](https://www.microsoft.com)
+
 This is my first portfolio, while learning at the Incubator Hub.
