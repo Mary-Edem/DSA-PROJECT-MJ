@@ -28,6 +28,11 @@ Eg
 select A,B,C
 WHERE A > B
 ```
+<img width="156" height="152" alt="Screenshot 2025-11-28 125246" src="https://github.com/user-attachments/assets/f748164b-8774-4fe5-b39b-410edf06d8f6" />
+
+<img width="342" height="102" alt="Screenshot 2023-12-12 090426" src="https://github.com/user-attachments/assets/8ca5cc21-a2fe-49bd-8137-90f55a388641" />
+
+
     
 
 This is my first portfolio, while learning at the Incubator Hub.
